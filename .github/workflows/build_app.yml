@@ -1,4 +1,3 @@
-cat << 'EOF' > .github/workflows/build_app.yml
 name: Compilation Windows OptiVet
 
 on:
@@ -39,4 +38,3 @@ jobs:
         with:
           name: OptiVet_Windows
           path: OptiVet_Windows/
-EOF
