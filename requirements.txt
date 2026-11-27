@@ -1,0 +1,7 @@
+pandas
+openpyxl
+requests
+ortools
+folium
+customtkinter
+pyinstaller
